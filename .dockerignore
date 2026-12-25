@@ -1,0 +1,8 @@
+.env
+**/node_modules
+**/bin
+**/obj
+frontend/dist
+backend/wwwroot
+**/__pycache__
+.git
